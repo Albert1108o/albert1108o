@@ -15,26 +15,11 @@ require_once __DIR__ . '/../layout/header.php';
         <h1 class="text-3xl md:text-5xl font-extrabold text-white mt-2 mb-4">
             Aula Web 01: Cálculo Intermediário e Avançado
         </h1>
-        <p class="text-lg text-slate-400 leading-relaxed">
-            Resumo claro do objetivo desta aula: explique o que o aluno aprende com esse material e como você organizou o conteúdo tanto na página web quanto na apostila escrita.
-        </p>
+        
     </div>
 
     <!-- Bloco de Acesso Direto -->
-    <div class="card-bg flex flex-wrap gap-4 mb-12 p-6 bg-slate-900/60 border border-slate-800 rounded-2xl items-center justify-between">
-        <div>
-            <h2 class="text-white font-semibold text-base">Acesse os materiais produzidos:</h2>
-            <p class="text-slate-400 text-xs mt-1">Disponível tanto em formato de site interativo quanto em apostila para leitura.</p>
-        </div>
-        <div class="flex flex-wrap gap-3">
-            <a href="https://SEU-LINK-DO-SITE-AQUI.com" target="_blank" class="px-5 py-2.5 bg-orange-500 text-white font-semibold text-sm rounded-lg hover:bg-orange-600 transition-all shadow-md shadow-orange-500/10">
-                Abrir Versão Site &nearr;
-            </a>
-            <a href="https://docs.google.com/document/d/SEU-LINK-DO-DOCS-AQUI" target="_blank" class="card-bg px-5 py-2.5 bg-slate-800 border border-slate-700 text-white font-semibold text-sm rounded-lg hover:bg-slate-700 transition-all">
-                Ler Apostila (Google Docs) &nearr;
-            </a>
-        </div>
-    </div>
+    
 
     <!-- Galeria em Carrossel -->
     <div class="space-y-14">
@@ -197,7 +182,6 @@ require_once __DIR__ . '/../layout/header.php';
         <ul class="space-y-2 text-sm text-slate-400 list-disc list-inside">
             <li><strong>Estruturação e Design:</strong> Organização visual limpa para facilitar o estudo.</li>
             <li><strong>Documentação Técnica:</strong> Tradução de conceitos técnicos para uma apostila acessível no Google Docs.</li>
-            <li><strong>Versionamento:</strong> Código salvo e organizado no GitHub durante todo o desenvolvimento.</li>
         </ul>
     </div>
 </main>

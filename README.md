@@ -86,6 +86,13 @@ Me chamo Guilherme Alberto, tenho 18 anos e sou natural de Fortaleza. Concluí o
 
 ---
 
+### 💼 Projetos em Destaque
+
+* **[TCC / Portfólio de Estágio](./tcc_portfolio)** — Site em PHP com Docker apresentando minha experiência no estágio, acompanhado de capturas de tela das aulas web e apostilas atualizadas.
+* *Projeto em equipe (em breve)* — Quando subir a pasta do projeto feito com os outros estagiários, basta transformar esta linha em link como `[Projeto em Equipe](./nome-da-pasta)`.
+
+---
+
 ### 📫 Contato
 
 <div>
